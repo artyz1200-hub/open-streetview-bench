@@ -1,0 +1,13 @@
+source,model,city,median_greenery,n_places,rank
+Mapillary,mask2former_vistas,Amsterdam,0.06523005,8,2
+Mapillary,mask2former_vistas,Paris,0.15112559,8,1
+Mapillary,segformer_ade,Amsterdam,0.05021985,8,2
+Mapillary,segformer_ade,Paris,0.14150874,8,1
+Mapillary,segformer_cityscapes,Amsterdam,0.0884978,8,2
+Mapillary,segformer_cityscapes,Paris,0.15676816,8,1
+Panoramax,mask2former_vistas,Amsterdam,0.00696309,8,2
+Panoramax,mask2former_vistas,Paris,0.13405359,8,1
+Panoramax,segformer_ade,Amsterdam,0.00177193,8,2
+Panoramax,segformer_ade,Paris,0.12617408,8,1
+Panoramax,segformer_cityscapes,Amsterdam,0.0034345,8,2
+Panoramax,segformer_cityscapes,Paris,0.13943856,8,1

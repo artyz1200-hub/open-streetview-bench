@@ -1,0 +1,7 @@
+group,model_a,model_b,n_photos,spearman,mean_abs_diff,median_diff_b_minus_a
+greenery,segformer_ade,segformer_cityscapes,40,0.91108409,0.02612628,0.0073026
+greenery,segformer_ade,mask2former_vistas,40,0.94052991,0.02389205,0.00799345
+greenery,segformer_cityscapes,mask2former_vistas,40,0.96307765,0.00874801,-0.00029469
+sky,segformer_ade,segformer_cityscapes,40,0.97766517,0.01159521,-0.00380972
+sky,segformer_ade,mask2former_vistas,40,0.98066817,0.01153276,-0.00203896
+sky,segformer_cityscapes,mask2former_vistas,40,0.99455706,0.00238037,-0.00012334

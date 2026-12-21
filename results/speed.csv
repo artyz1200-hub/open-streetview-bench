@@ -1,0 +1,4 @@
+model,median_seconds,min_seconds,max_seconds,n_photos,device,threads,input_size
+segformer_ade,2.949,2.885,3.333,7,cpu,6,672x512
+segformer_cityscapes,2.411,2.281,2.454,7,cpu,6,672x512
+mask2former_vistas,7.943,7.857,8.039,7,cpu,6,672x512

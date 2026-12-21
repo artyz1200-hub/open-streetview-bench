@@ -1,0 +1,4 @@
+model_a,model_b,miou_b_minus_a,ci_low,ci_high
+segformer_ade,segformer_cityscapes,0.05861409,0.02015376,0.09696433
+segformer_ade,mask2former_vistas,0.07121704,0.03658616,0.10418221
+segformer_cityscapes,mask2former_vistas,0.01260295,-0.00551041,0.02655677

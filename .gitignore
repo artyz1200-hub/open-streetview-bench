@@ -1,0 +1,8 @@
+.env
+.venv/
+cache/
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+mapillary_token.txt

@@ -1,0 +1,9 @@
+city,country,places,both_measured,selected
+Paris,FR,394.0,True,True
+Lyon,FR,311.0,True,False
+Strasbourg,FR,360.0,True,False
+Berlin,DE,,False,False
+Amsterdam,NL,472.0,True,True
+Vienna,AT,82.0,True,False
+Zagreb,HR,187.0,True,False
+Barcelona,ES,89.0,True,False

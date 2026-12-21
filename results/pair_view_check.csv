@@ -1,0 +1,21 @@
+pair_id,same_view,note
+Paris_01,True,
+Paris_02,True,
+Paris_03,True,
+Paris_04,True,
+Paris_05,True,
+Paris_06,True,
+Paris_07,True,
+Paris_08,True,
+Paris_09,True,
+Paris_10,True,
+Amsterdam_01,True,
+Amsterdam_02,True,
+Amsterdam_03,True,
+Amsterdam_04,False,"canal view against a road junction, the stored angle of 0 looks like a missing value"
+Amsterdam_05,False,"street view against a wall"
+Amsterdam_06,True,
+Amsterdam_07,False,"canal under a bridge against a wall"
+Amsterdam_08,True,
+Amsterdam_09,True,
+Amsterdam_10,False,"different buildings"

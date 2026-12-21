@@ -1,0 +1,80 @@
+# Everything that shapes the results is fixed here, before any bulk data is collected.
+seed: 20261221
+
+window_m: 1500            # side of the square study window, in metres (built in the city's UTM zone)
+
+# Window centres: the main cathedral or the central old-town square of each city.
+cities:
+  Paris:      {country: FR, lat: 48.8530, lon: 2.3499,  utm: 32631, tz: Europe/Paris,     landmark: Notre-Dame}
+  Lyon:       {country: FR, lat: 45.7607, lon: 4.8274,  utm: 32631, tz: Europe/Paris,     landmark: Cathedral Saint-Jean}
+  Strasbourg: {country: FR, lat: 48.5818, lon: 7.7510,  utm: 32632, tz: Europe/Paris,     landmark: Strasbourg Cathedral}
+  Berlin:     {country: DE, lat: 52.5191, lon: 13.4010, utm: 32633, tz: Europe/Berlin,    landmark: Berlin Cathedral}
+  Amsterdam:  {country: NL, lat: 52.3731, lon: 4.8926,  utm: 32631, tz: Europe/Amsterdam, landmark: Dam Square}
+  Vienna:     {country: AT, lat: 48.2085, lon: 16.3731, utm: 32633, tz: Europe/Vienna,    landmark: Stephansdom}
+  Zagreb:     {country: HR, lat: 45.8131, lon: 15.9772, utm: 32633, tz: Europe/Zagreb,    landmark: Ban Jelacic Square}
+  Barcelona:  {country: ES, lat: 41.3840, lon: 2.1762,  utm: 32631, tz: Europe/Madrid,    landmark: Barcelona Cathedral}
+
+dates:
+  min_year: 2004          # older dates are treated as broken camera clocks
+  reference: "2026-12-21" # "last 3 years" and "future date" are counted from this day
+  recent_years: 3
+
+coverage:
+  step_m: 10              # one sample point per 10 m of street
+  radius_m: 15            # a point is covered if an image is this close
+  footpath_types: [footway, pedestrian, path, steps, cycleway, track, bridleway, corridor]
+
+city_selection:
+  # A place = a street sample point covered by BOTH sources; places are thinned to 50 m apart (fixed seed).
+  # Cities with fewer than min_places are out. The rest are ranked by number of places.
+  # First pass takes the best city of each country. A second pass fills free slots with the next best cities.
+  min_places: 40
+  max_cities: 2
+
+pairs:
+  per_city: 10
+  min_spacing_m: 50
+  max_pair_distance_m: 15
+  max_heading_diff_deg: 30
+  view_hfov_deg: 90       # 360 images are cut to this horizontal angle
+  view_size: [1024, 768]
+  # Candidate pairs at a place are ranked by: same season, smaller date gap, smaller distance.
+  # 360+360 pairs look along the street. Portrait photos are not used.
+
+models:
+  segformer_ade:
+    name: nvidia/segformer-b2-finetuned-ade-512-512
+    revision: de01bae28967510f9ddd496c60a969357195400c
+    label: SegFormer-B2 ADE20K
+  segformer_cityscapes:
+    name: nvidia/segformer-b2-finetuned-cityscapes-1024-1024
+    revision: d633b2072669ca68d8f8e309de9b52bfdbf6bf72
+    label: SegFormer-B2 Cityscapes
+  mask2former_vistas:
+    name: facebook/mask2former-swin-large-mapillary-vistas-semantic
+    revision: 4772b6bf101d91f2534c106dc524d906aeb3c68a
+    label: Mask2Former-L Vistas
+
+# Every model gets the same input: photo shape kept, sides are multiples of 32, about this many pixels.
+input_pixels:
+  main: 344064            # 672 x 512 for a 4:3 photo, used everywhere
+
+camvid:
+  repo: lih627/CamVid
+  n_images: 30
+  speed_images: 7         # separate clean speed test, nothing else running
+  warmup_images: 2
+
+# Picked by eye: one from the pairs, three from 35 random photos taken near water. For looking only, nothing is scored.
+water_gallery:
+  - [Amsterdam, Mapillary, "1548522067129164"]
+  - [Paris, Mapillary, "189464249674286"]
+  - [Amsterdam, Mapillary, "320332756104932"]
+  - [Paris, Panoramax, ac265c91-976e-4fcf-8b37-8de671937fdf]
+
+# Cover picture: 360 photos from the pairs, chosen by eye.
+hero: [[Paris_09, mly], [Paris_09, pnx], [Amsterdam_08, mly], [Amsterdam_08, pnx]]
+bootstrap_samples: 10000
+
+# One pair per city for the woven picture, chosen by eye.
+shown_pairs: [Paris_04, Amsterdam_09]

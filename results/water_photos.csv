@@ -1,0 +1,5 @@
+photo,city,source,id,date,author,license,license_url,page_url
+canal_01,Amsterdam,Mapillary,1548522067129164,2021-01-24,yura15cbx,CC-BY-SA-4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://www.mapillary.com/app/?pKey=1548522067129164
+canal_02,Paris,Mapillary,189464249674286,2015-08-31,shlublu,CC-BY-SA-4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://www.mapillary.com/app/?pKey=189464249674286
+canal_03,Amsterdam,Mapillary,320332756104932,2017-03-02,amsmapping,CC-BY-SA-4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://www.mapillary.com/app/?pKey=320332756104932
+canal_04,Paris,Panoramax,ac265c91-976e-4fcf-8b37-8de671937fdf,2025-08-04,Robot8A,CC-BY-SA-4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://api.panoramax.xyz/?pic=ac265c91-976e-4fcf-8b37-8de671937fdf

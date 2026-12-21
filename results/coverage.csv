@@ -1,0 +1,91 @@
+city,source,period,kind,network_km,covered_pct,n_points
+Paris,Mapillary,all,road,47.751293,81.189682,5028
+Paris,Mapillary,all,footpath,120.556222,75.482478,13423
+Paris,Mapillary,all,all streets,168.307516,77.101695,18451
+Paris,Mapillary,last 3 years,road,47.751293,32.831803,5028
+Paris,Mapillary,last 3 years,footpath,120.556222,25.451339,13423
+Paris,Mapillary,last 3 years,all streets,168.307516,27.545284,18451
+Paris,Panoramax,all,road,47.751293,92.516759,5028
+Paris,Panoramax,all,footpath,120.556222,89.495594,13423
+Paris,Panoramax,all,all streets,168.307516,90.352743,18451
+Paris,Panoramax,last 3 years,road,47.751293,92.049185,5028
+Paris,Panoramax,last 3 years,footpath,120.556222,87.0909,13423
+Paris,Panoramax,last 3 years,all streets,168.307516,88.497637,18451
+Lyon,Mapillary,all,road,39.166876,73.334294,4180
+Lyon,Mapillary,all,footpath,89.153864,69.282417,9833
+Lyon,Mapillary,all,all streets,128.32074,70.519157,14013
+Lyon,Mapillary,last 3 years,road,39.166876,6.495431,4180
+Lyon,Mapillary,last 3 years,footpath,89.153864,3.613114,9833
+Lyon,Mapillary,last 3 years,all streets,128.32074,4.492873,14013
+Lyon,Panoramax,all,road,39.166876,93.811835,4180
+Lyon,Panoramax,all,footpath,89.153864,86.825716,9833
+Lyon,Panoramax,all,all streets,128.32074,88.958064,14013
+Lyon,Panoramax,last 3 years,road,39.166876,87.463599,4180
+Lyon,Panoramax,last 3 years,footpath,89.153864,81.8779,9833
+Lyon,Panoramax,last 3 years,all streets,128.32074,83.582803,14013
+Strasbourg,Mapillary,all,road,43.32144,72.041024,4442
+Strasbourg,Mapillary,all,footpath,51.7568,73.926926,5422
+Strasbourg,Mapillary,all,all streets,95.07824,73.067634,9864
+Strasbourg,Mapillary,last 3 years,road,43.32144,18.843225,4442
+Strasbourg,Mapillary,last 3 years,footpath,51.7568,26.154196,5422
+Strasbourg,Mapillary,last 3 years,all streets,95.07824,22.823026,9864
+Strasbourg,Panoramax,all,road,43.32144,94.673733,4442
+Strasbourg,Panoramax,all,footpath,51.7568,88.613759,5422
+Strasbourg,Panoramax,all,all streets,95.07824,91.374925,9864
+Strasbourg,Panoramax,last 3 years,road,43.32144,88.30708,4442
+Strasbourg,Panoramax,last 3 years,footpath,51.7568,86.325635,5422
+Strasbourg,Panoramax,last 3 years,all streets,95.07824,87.228461,9864
+Berlin,Panoramax,all,road,34.637939,1.479716,3669
+Berlin,Panoramax,all,footpath,69.272829,1.768239,7264
+Berlin,Panoramax,all,all streets,103.910768,1.672062,10933
+Berlin,Panoramax,last 3 years,road,34.637939,1.479716,3669
+Berlin,Panoramax,last 3 years,footpath,69.272829,1.624849,7264
+Berlin,Panoramax,last 3 years,all streets,103.910768,1.57647,10933
+Amsterdam,Mapillary,all,road,51.617216,98.785211,5260
+Amsterdam,Mapillary,all,footpath,47.665506,92.523997,5131
+Amsterdam,Mapillary,all,all streets,99.282722,95.77921,10391
+Amsterdam,Mapillary,last 3 years,road,51.617216,60.318919,5260
+Amsterdam,Mapillary,last 3 years,footpath,47.665506,68.003971,5131
+Amsterdam,Mapillary,last 3 years,all streets,99.282722,64.008503,10391
+Amsterdam,Panoramax,all,road,51.617216,99.012892,5260
+Amsterdam,Panoramax,all,footpath,47.665506,77.43838,5131
+Amsterdam,Panoramax,all,all streets,99.282722,88.654997,10391
+Amsterdam,Panoramax,last 3 years,road,51.617216,96.878386,5260
+Amsterdam,Panoramax,last 3 years,footpath,47.665506,76.560829,5131
+Amsterdam,Panoramax,last 3 years,all streets,99.282722,87.123953,10391
+Vienna,Mapillary,all,road,47.221692,95.919777,5088
+Vienna,Mapillary,all,footpath,112.133218,94.310586,12383
+Vienna,Mapillary,all,all streets,159.354909,94.787438,17471
+Vienna,Mapillary,last 3 years,road,47.221692,60.207944,5088
+Vienna,Mapillary,last 3 years,footpath,112.133218,55.074371,12383
+Vienna,Mapillary,last 3 years,all streets,159.354909,56.595604,17471
+Vienna,Panoramax,all,road,47.221692,7.054724,5088
+Vienna,Panoramax,all,footpath,112.133218,8.998345,12383
+Vienna,Panoramax,all,all streets,159.354909,8.422391,17471
+Vienna,Panoramax,last 3 years,road,47.221692,3.611504,5088
+Vienna,Panoramax,last 3 years,footpath,112.133218,5.050144,12383
+Vienna,Panoramax,last 3 years,all streets,159.354909,4.623832,17471
+Zagreb,Mapillary,all,road,40.64467,64.475905,4240
+Zagreb,Mapillary,all,footpath,75.476991,69.809933,7918
+Zagreb,Mapillary,all,all streets,116.12166,67.942927,12158
+Zagreb,Mapillary,last 3 years,road,40.64467,41.911053,4240
+Zagreb,Mapillary,last 3 years,footpath,75.476991,42.60834,7918
+Zagreb,Mapillary,last 3 years,all streets,116.12166,42.364277,12158
+Zagreb,Panoramax,all,road,40.64467,35.912503,4240
+Zagreb,Panoramax,all,footpath,75.476991,36.617414,7918
+Zagreb,Panoramax,all,all streets,116.12166,36.370682,12158
+Zagreb,Panoramax,last 3 years,road,40.64467,33.90363,4240
+Zagreb,Panoramax,last 3 years,footpath,75.476991,34.798545,7918
+Zagreb,Panoramax,last 3 years,all streets,116.12166,34.485309,12158
+Barcelona,Mapillary,all,road,40.899848,73.227531,4251
+Barcelona,Mapillary,all,footpath,85.302557,72.945814,9062
+Barcelona,Mapillary,all,all streets,126.202405,73.037114,13313
+Barcelona,Mapillary,last 3 years,road,40.899848,36.576864,4251
+Barcelona,Mapillary,last 3 years,footpath,85.302557,33.455385,9062
+Barcelona,Mapillary,last 3 years,all streets,126.202405,34.466998,13313
+Barcelona,Panoramax,all,road,40.899848,7.485398,4251
+Barcelona,Panoramax,all,footpath,85.302557,8.533679,9062
+Barcelona,Panoramax,all,all streets,126.202405,8.193951,13313
+Barcelona,Panoramax,last 3 years,road,40.899848,1.900458,4251
+Barcelona,Panoramax,last 3 years,footpath,85.302557,1.701741,9062
+Barcelona,Panoramax,last 3 years,all streets,126.202405,1.766141,13313
