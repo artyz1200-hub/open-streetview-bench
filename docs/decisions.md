@@ -32,3 +32,18 @@ Rules were written before looking at results. Later changes are listed here with
   there, which is below the rule of 40 shared places, so Berlin could not be selected in any case.
 - **2026-12-21, water photos.** The first automatic rule (camera near water and pointing at it) picked photos taken on bridges
   with no water in view. The 4 gallery photos were then picked by eye by the AI coding assistant. Nothing is scored on them.
+- **2026-12-21, finding 4 rewritten after a robustness check.** The README said that a change of source moves the greenery share more
+  than a change of model, by +2.3 [+0.5, +4.8] points. The project owner checked this and found it fragile. Without one pair, `Amsterdam_08`,
+  the difference is +1.2 [+0.3, +2.2]. With only the pairs that show the same view on different days it is +1.1 [-0.2, +2.3]. In `Amsterdam_08`
+  the same author took both photos on the same day, and a large tree is in only one of them. This is framing, not the source. The text now says
+  that two photos of one place can differ more than two models on one photo, and that these data cannot show a source effect. The old
+  numbers in `results/source_vs_model.csv` did not change. The checks are in `results/source_vs_model_checks.csv`.
+- **2026-12-21, bare trees added to the limits.** The models paint a tree crown without leaves as greenery, together with the sky between the
+  branches. "Greenery" in this study means vegetation in the frame, not leaves.
+- **2026-12-21, coverage by year.** `results/coverage_by_year.csv` counts a street point from the year of the oldest photo within 15 m. A few Mapillary
+  photos have a broken date (16 in Paris, 2 in Strasbourg, 1 in Lyon) and fit no year. In Paris and Lyon a few metres of street are covered only by such photos, so
+  the value for 2026 is up to 0.02 points below `coverage.csv`. The column `only_broken_date_pct` holds this part, and the sum is equal.
+- **2026-12-22, presentation.** The slides in `docs/presentation/` read their numbers from a file that `scripts/build_presentation.py` makes from `results/`,
+  and `tests/test_presentation.py` compares the text on the screen with `results/` again. Three things are only for the eye and touch no result:
+  the black area under the car in the Paris 360 degree photo is filled with the colours around it, the mask on the first street has smoother edges, and the
+  street maps are drawn at a tilt. All photos and masks were already in the cache. No model was run and no photo was downloaded.

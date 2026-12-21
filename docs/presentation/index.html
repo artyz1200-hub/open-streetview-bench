@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Same street. Different eyes.</title>
+<meta name="description" content="Which open street photos and which segmentation model should you trust? A short visual talk.">
+<meta name="theme-color" content="#0d1117">
+<meta property="og:title" content="Same street. Different eyes.">
+<meta property="og:description" content="Which open street photos and which segmentation model should you trust? 8 city centres, 2 photo sources, 3 models.">
+<meta property="og:image" content="https://artyz1200-hub.github.io/open-streetview-bench/presentation/img/thumbs/01.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2a14 14 0 0 0 0 28z' fill='%23338ced'/%3E%3Cpath d='M16 2a14 14 0 0 1 0 28z' fill='%23e76624'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="deck" aria-label="Presentation">
+
+<section class="scene" id="s1" aria-label="Same street. Different eyes.">
+  <img class="planet-poster" src="img/planet_opening.jpg" alt="A street in Paris wrapped into a small planet">
+  <img class="full street-still" src="img/street_opening.jpg" alt="The same street in Paris seen from the road">
+  <div class="stage full"><canvas id="street-canvas" class="full" tabindex="0" aria-label="360 degree photo of a street in Paris. Drag, or use the W A S D keys, to look around."></canvas></div>
+  <div class="s1-title">
+    <h1>Same street.<br>Different eyes.</h1>
+    <p class="cue"><span class="mouse">Click</span><span class="touch">Tap</span> to fall in</p>
+  </div>
+  <div class="s1-street plate">
+    <h2>You are standing in one open photo.</h2>
+    <p class="cap">Drag to look around<span class="mouse">, or use W A S D</span></p>
+  </div>
+  <p class="cap credit" data-credit="opening.credit"></p>
+  <aside class="note" data-sec="40">This small planet is one 360 degree photo from Paris. Somebody took it and gave it to everybody. Let us fall in. Now we stand on the street, and we can look around.</aside>
+</section>
+
+<section class="scene" id="s2" aria-label="What the model sees">
+  <img class="full street-still" src="img/street_mask.jpg" alt="The street in Paris painted in one colour per class">
+  <div class="stage full"></div>
+  <div class="s2-labels"></div>
+  <div class="s1-street plate">
+    <h2>A model turns the street into six colours.</h2>
+    <p class="cap">Mask2Former. White is everything else.</p>
+  </div>
+  <p class="cap credit" data-credit="opening.credit"></p>
+  <aside class="note" data-sec="30">A computer model looks at the same street. It gives every pixel a class: sky, building, greenery, ground, vehicle, person. Researchers use this to measure how green a street is.</aside>
+</section>
+
+<section class="scene" id="s3" aria-label="The question">
+  <div class="stage full dim"></div>
+  <div class="s3-text rise">
+    <h2>Which open photos and which model should you trust?</h2>
+    <ul class="s3-facts">
+      <li><b data-n="total.cities|0"></b> city centres</li><li><b data-n="total.photos|int"></b> photos</li><li><b data-n="total.models|0"></b> models</li>
+    </ul>
+    <p class="s3-key"><span class="mly">Mapillary is always blue.</span> <span class="pnx">Panoramax is always orange.</span></p>
+    <p class="cap">Two open services where people share street photos. Counted: photos with a valid date in the windows that we measured.</p>
+  </div>
+  <aside class="note" data-sec="25">Two open services share street photos: Mapillary and Panoramax. Mapillary is always blue here, Panoramax is always orange. We asked a simple question: which photos and which model should you trust?</aside>
+</section>
+
+<section class="scene" id="s4" aria-label="Paris lights up">
+  <div class="stage full"></div><canvas class="flat" aria-hidden="true"></canvas>
+  <div class="s4-text">
+    <h2 class="s4-claim"></h2>
+    <p class="s4-year"></p>
+    <dl class="s4-share">
+      <div class="mly"><dt>Mapillary</dt><dd></dd></div>
+      <div class="pnx"><dt>Panoramax</dt><dd></dd></div>
+    </dl>
+    <p class="cap">of the street length has a photo within 15 m</p>
+  </div>
+  <ul class="key s4-key">
+    <li class="mly">Mapillary only</li><li class="pnx">Panoramax only</li><li class="both">both</li><li class="none">no photo yet</li>
+  </ul>
+  <div class="s4-time">
+    <button type="button" class="play" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
+    <div class="track">
+      <svg class="curves" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input type="range" step="1" aria-label="Year">
+      <div class="ticks" aria-hidden="true"></div>
+    </div>
+  </div>
+  <p class="cap credit">Paris, 1.5 × 1.5 km around Notre-Dame. Streets © OpenStreetMap contributors</p>
+  <aside class="note" data-sec="50">This is the centre of Paris. A street lights up when it gets its first photo. For years almost all the light is blue. Then Panoramax starts to grow, and in the end it covers more streets. White streets have both.</aside>
+</section>
+
+<section class="scene" id="s5" aria-label="Eight cities">
+  <h2 class="head rise">The best source depends on the city.</h2>
+  <ul class="key head-key rise"><li class="mly">Mapillary only</li><li class="pnx">Panoramax only</li><li class="both">both</li><li class="none">no photo</li></ul>
+  <ul class="board"></ul>
+  <div class="stage full"></div>
+  <p class="cap foot">Share of the street length with a photo of any year within 15 m. Each disc is 1.5 km wide. <span class="act"><span class="mouse">Click</span><span class="touch">Tap</span> a city to open it.</span> Streets © OpenStreetMap contributors</p>
+  <div class="city" role="dialog" aria-label="City details" aria-hidden="true"><canvas></canvas><div class="city-text"></div></div>
+  <aside class="note" data-sec="35">Paris is one of eight cities. In France and in Amsterdam both sources are strong. In Vienna, Zagreb and Barcelona Mapillary leads. In Berlin there were too many Mapillary photos to download, so we say: not measured.</aside>
+</section>
+
+<section class="scene" id="s6" aria-label="Fresh photos">
+  <h2 class="head rise">Want fresh photos? In France, the blue fades.</h2>
+  <div class="s6-bar rise">
+    <div class="seg" role="group" aria-label="Age of the photos"><button type="button" data-fresh="0">any year</button><button type="button" data-fresh="1">last 3 years</button></div>
+    <p>Roads in Lyon: <span class="mly">Mapillary</span> <b data-n="cities.Lyon.Mapillary.any.road|%"></b> → <b data-n="cities.Lyon.Mapillary.fresh.road|%"></b>, <span class="pnx">Panoramax</span> <b data-n="cities.Lyon.Panoramax.any.road|%"></b> → <b data-n="cities.Lyon.Panoramax.fresh.road|%"></b></p>
+  </div>
+  <ul class="board"></ul>
+  <p class="cap foot">Below the discs: share of the length of all streets with a photo within 15 m. Streets © OpenStreetMap contributors</p>
+  <aside class="note" data-sec="30">Now we keep only photos from the last three years. Look at Lyon. On its roads Mapillary falls from <span data-n="cities.Lyon.Mapillary.any.road|0"></span> to <span data-n="cities.Lyon.Mapillary.fresh.road|0"></span> percent. Panoramax stays high. Always check the date of your photos.</aside>
+</section>
+
+<section class="scene" id="s7" aria-label="One place, two photos">
+  <div class="s7-text">
+    <h2>Same place, but never the same photo.</h2>
+    <p class="s7-gap"></p>
+    <div class="thumbs" role="group" aria-label="Place"></div>
+    <button type="button" class="pill s7-cut"></button>
+    <p class="cap">The cameras stood at different points, so the pictures cannot match. They are cut to 4:3 and never stretched.</p>
+  </div>
+  <div class="cmp">
+    <div class="bars" aria-hidden="true"></div>
+    <div class="cmp-box">
+      <img class="m" alt="Mapillary photo"><div class="veil"><img class="p" alt="Panoramax photo"></div>
+      <div class="strips" aria-hidden="true"></div>
+      <div class="handle" role="slider" tabindex="0" aria-label="Curtain between the two photos" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    </div>
+    <div class="cmp-foot"><p class="mly"><b>Mapillary</b> <span class="cap"></span></p><p class="pnx"><b>Panoramax</b> <span class="cap"></span></p></div>
+  </div>
+  <aside class="note" data-sec="35">Here is one place, seen twice. Left is Mapillary, right is Panoramax. The light, the season and the camera are different. Cut into strips, the street still holds together, but not perfectly.</aside>
+</section>
+
+<section class="scene" id="s8" aria-label="Which source is greener?">
+  <h2 class="s8-head"><span data-at="0">Which source is greener?</span><span data-at="1">One frame caught the tree.</span><span data-at="2">Framing can matter more than the source.</span></h2>
+  <div class="s8-pair">
+    <figure class="side mly">
+      <div class="frame"><img src="img/twist_mly.jpg" alt="Amsterdam street with a large tree on the right"><img class="green" src="img/twist_mly_green.png" alt=""></div>
+      <figcaption><strong class="num" data-n="twist.greenery.Mapillary|%"></strong><span class="what"><b>Mapillary</b><span class="cap">greenery in the photo</span></span><span class="cap by" data-credit="twist.credit.Mapillary"></span></figcaption>
+    </figure>
+    <figure class="side pnx">
+      <div class="frame"><img src="img/twist_pnx.jpg" alt="The same Amsterdam crossing without the tree"><img class="green" src="img/twist_pnx_green.png" alt=""><img class="tree" src="img/twist_tree.jpg" alt="The same Panoramax photo turned to the right: a row of trees"><canvas aria-hidden="true"></canvas></div>
+      <figcaption><strong class="num" data-n="twist.greenery.Panoramax|%"></strong><span class="what"><b>Panoramax</b><span class="cap">greenery in the photo</span></span><span class="cap by" data-credit="twist.credit.Panoramax"></span></figcaption>
+    </figure>
+  </div>
+  <p class="s8-foot"><span data-at="1">Same author, same day, cameras <span data-n="twist.distance_m|0"></span> m apart. Green = what Mask2Former counts.</span><span data-at="2">Same 360° photo, turned right. The trees were just outside the frame.</span></p>
+  <aside class="note" data-sec="65">One place in Amsterdam. Mapillary says <span data-n="twist.greenery.Mapillary|0"></span> percent greenery, Panoramax says <span data-n="twist.greenery.Panoramax|0"></span>. Which source is greener? Wait for answers. Then open the photos: the same person took both on the same day. One frame caught the tree, the other did not. Turn the camera, and here are the trees.</aside>
+</section>
+
+<section class="scene" id="s9" aria-label="Three models, one canal">
+  <h2 class="head s9-head"><span data-at="0">The first model finds the water.</span><span data-at="1">The second has no word for water.</span><span data-at="2">The third finds it again.</span><span data-at="3">At the water, the models disagree.</span></h2>
+  <div class="s9-row">
+    <div class="s9-pic"><img src="img/canal.jpg" alt="Row of houses at a canal in Amsterdam"></div>
+    <div class="s9-side"><p class="cap">Water in this photo</p><div class="s9-list" role="group" aria-label="Model"></div>
+      <ul class="key s9-key"></ul></div>
+  </div>
+  <p class="cap foot">For looking only: there are no labels for water, so nothing is scored here. <span data-credit="canal.credit"></span></p>
+  <aside class="note" data-sec="35">Three models look at one canal. The first finds the water. The second was trained on Cityscapes, which has no water class, so it calls the canal houses and road. The third finds the water again. Orange shows where the models disagree.</aside>
+</section>
+
+<section class="scene" id="s10" aria-label="Accuracy and speed">
+  <h2 class="head s10-head"><span data-at="0">The small street model almost keeps up.</span><span data-at="1">Greenery and people set the models apart.</span></h2>
+  <ul class="key s10-key"></ul>
+  <div class="plot" role="img" aria-label="Accuracy and speed of three models"></div>
+  <p class="s10-gap"><span data-at="0"><b data-n="faster|1"></b> times faster. Accuracy gap <b data-n="gap.d|+1"></b> <span data-n="gap|ci"></span> points: not clear.</span><span data-at="1">Overlap with the human labels (IoU) for each class.</span></p>
+  <p class="cap foot"><span data-n="total.labelled|0"></span> photos from CamVid. Lines and brackets: 95% interval. Speed: median on a laptop CPU.</p>
+  <table class="hidden"></table>
+  <aside class="note" data-sec="40">Higher is more accurate, left is faster. The small model trained on street photos is almost as good as the large one, and it is about three times faster. The accuracy gap is not clear, because the interval includes zero. The models differ most for greenery and people.</aside>
+</section>
+
+<section class="scene" id="s11" aria-label="What should you use?">
+  <div class="s11-ask">
+    <p>I study <select aria-label="City" data-q="city"></select></p>
+    <p>with <select aria-label="Age of the photos" data-q="age"><option value="fresh">photos from the last 3 years</option><option value="any">photos of any year</option></select></p>
+    <p>and my model must <select aria-label="What the model must do" data-q="need"><option value="fast">be fast</option><option value="green">find greenery best</option><option value="water">find water</option><option value="sell">be free for business</option></select>.</p>
+  </div>
+  <div class="s11-out" aria-live="polite"><div class="src"><h2></h2><p></p></div><div class="mod"><h2></h2><p></p></div></div>
+  <p class="cap foot">Advice from our own measurements only. <span class="act"><span class="mouse">Click</span><span class="touch">Tap</span> a word to change it.</span></p>
+  <aside class="note" data-sec="30">So what should you use? It depends on your city and your task. Tell us three things, and the page gives an answer with the number behind it. If we did not measure something, it says so.</aside>
+</section>
+
+<section class="scene" id="s12" aria-label="Honest limits">
+  <div class="s12-row solid rise"><h2>Trust the maps.</h2><p><b data-n="total.photos|int"></b> photos, <b data-n="total.cities|0"></b> city centres.</p></div>
+  <div class="s12-row hint rise"><h2>Treat the pairs as a hint.</h2><p><b data-n="total.pairs|0"></b> pairs, <b data-n="total.pair_cities|0"></b> cities, <b data-n="total.labelled|0"></b> labelled photos.</p></div>
+  <p class="cap foot">Another photo moves greenery more than another model by <span data-n="checks.all.d|+1"></span> <span data-n="checks.all|ci"></span> points (n = <span data-n="checks.all.n|0"></span>). Without the tree pair: <span data-n="checks.without.d|+1"></span> <span data-n="checks.without|ci"></span> (n = <span data-n="checks.without.n|0"></span>). These data cannot show that the source is the reason. Bare trees count as greenery too.</p>
+  <aside class="note" data-sec="30">What can you trust? The coverage maps are solid. The pairs are only a first look: <span data-n="total.pairs|0"></span> places in two cities. They cannot show that one source is greener than the other.</aside>
+</section>
+
+<section class="scene" id="s13" aria-label="The end and credits">
+  <div class="s13-end">
+    <figure class="ball pnx"><div><img src="img/planet_opening.jpg" alt="Planet made from a 360 degree photo of Paris"></div><figcaption>Paris<span class="cap" data-credit="opening.credit"></span></figcaption></figure>
+    <figure class="ball mly"><div><img src="img/planet_amsterdam.jpg" alt="Planet made from a 360 degree photo of Amsterdam"></div><figcaption>Amsterdam<span class="cap" data-credit="twist.credit.Mapillary"></span></figcaption></figure>
+    <div class="s13-text">
+      <h2>Same street. Different eyes.<br>Look at both.</h2>
+      <div class="s13-links"><img src="img/qr.svg" alt="QR code with the address of the project"><p><a class="repo" target="_blank" rel="noopener"></a><a href="../index.html" target="_blank" rel="noopener">Open the interactive map</a></p></div>
+    </div>
+  </div>
+  <div class="s13-credits">
+    <h2>Credits</h2>
+    <ul></ul>
+    <p class="cap">All photos were resized or cut, and masks were computed from them. The empty area under the car in the Paris 360° photo is filled with the colours around it. Collages and masks made from CC BY-SA photos are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Streets and water © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Font: Overpass, <a href="fonts/OFL.txt" target="_blank" rel="noopener">SIL Open Font License</a>. Code: MIT.</p>
+  </div>
+  <aside class="note" data-sec="20">Two cities, two sources, one lesson: look at the photos before you trust the number. The code, the data and the map are open. Thank you.</aside>
+</section>
+
+</main>
+
+<nav id="progress" aria-label="Scenes"></nav>
+<div id="notes" hidden></div>
+<div id="overview" class="sheet" role="dialog" aria-label="All scenes" hidden></div>
+<div id="help" class="sheet" role="dialog" aria-label="Keys" hidden>
+  <dl>
+    <div><dt>→ Space PageDown</dt><dd>next</dd></div><div><dt>← PageUp</dt><dd>back</dd></div><div><dt>F</dt><dd>full screen</dd></div>
+    <div><dt>O</dt><dd>all scenes</dd></div><div><dt>N</dt><dd>speaker notes</dd></div><div><dt>P</dt><dd>notes in a second window</dd></div><div><dt>W A S D</dt><dd>look around in the 360° photo</dd></div><div><dt>Esc</dt><dd>close</dd></div>
+  </dl>
+</div>
+<button type="button" id="ask" aria-label="Show the keys">?</button>
+<noscript><p style="padding:2em">This presentation needs JavaScript.</p></noscript>
+
+<script src="js/core.js"></script>
+<script src="js/pano.js"></script>
+<script src="js/citymap.js"></script>
+<script src="js/scene-street.js"></script>
+<script src="js/scene-cities.js"></script>
+<script src="js/scene-photos.js"></script>
+<script src="js/scene-models.js"></script>
+<script src="data/numbers.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>

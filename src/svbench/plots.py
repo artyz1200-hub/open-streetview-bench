@@ -214,10 +214,10 @@ def picture(fig, img, box):
     return ax
 
 
-def disagreement(path, codes):
+def disagreement(path, codes, size=(600, 400)):
     """Dark photo with a glow where the models do not name the same group."""
-    base = np.asarray(cover(Image.open(path).convert("L"), (600, 400)), float)[..., None] / 255
-    c = [np.asarray(cover(Image.fromarray(x), (600, 400), Image.NEAREST)) for x in codes]
+    base = np.asarray(cover(Image.open(path).convert("L"), size), float)[..., None] / 255
+    c = [np.asarray(cover(Image.fromarray(x), size, Image.NEAREST)) for x in codes]
     n = (c[0] != c[1]).astype(int) + (c[1] != c[2]) + (c[0] != c[2])       # 0 all agree, 2 one differs, 3 all differ
     out = base * np.array([[[0.32, 0.36, 0.42]]])
     for k, col, a in [(2, (1.0, 0.62, 0.10), 0.72), (3, (1.0, 0.97, 0.82), 0.95)]:
@@ -368,7 +368,7 @@ def paired_differences(d, text, sub, subsets=("same season", "same season, same 
 
 
 # ---------------------------------------------------------------- does the conclusion change?
-def conclusion(rk, sv, text, sub):
+def conclusion(rk, sv, text, sub, right):
     """Left: the city comparison for every source and model. Right: how far one swap moves the number."""
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(14, 6.4))
     fig.subplots_adjust(left=0.215, right=0.975, top=0.80, bottom=0.11, wspace=0.62)
@@ -394,11 +394,11 @@ def conclusion(rk, sv, text, sub):
         bx.text(100 * hi + 0.35, a, f"{100 * v:.1f}", va="center", fontsize=10.5)
     short = [d.replace("SegFormer-", "").replace("Mask2Former-L ", "") for d in t.detail]
     bx.set(yticks=y, xlim=(0, 100 * t.ci_high.max() * 1.15), ylim=(-0.6, len(t)), xlabel="mean change of the greenery share (percentage points)")
-    bx.set_yticklabels([f"other source, {d}" if s == "source" else f"other model, {d}" for s, d in zip(t.swap, short)], color=INK, fontsize=10.5)
+    bx.set_yticklabels([f"other photo, {d}" if s == "source" else f"other model, {d}" for s, d in zip(t.swap, short)], color=INK, fontsize=10.5)
     for x in (ax, bx):
         x.spines["left"].set_visible(False)
         x.grid(axis="y", visible=False)
         x.grid(axis="x")
-    bx.set_title("Swap one thing at the same place")
+    bx.set_title(right)
     title(fig, text, sub)
     return fig

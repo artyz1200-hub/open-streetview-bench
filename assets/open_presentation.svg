@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="56" viewBox="0 0 330 56" role="img" aria-label="Open the presentation">
+<rect width="330" height="56" rx="28" fill="#0d1117"/><rect x="1" y="1" width="328" height="54" rx="27" fill="none" stroke="#5b6673" stroke-width="2"/>
+<circle cx="29" cy="28" r="15" fill="#338ced"/><path d="M29 13a15 15 0 0 1 0 30z" fill="#e76624"/><path d="M25 21l11 7-11 7z" fill="#fff"/>
+<text x="58" y="35" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff">Open the presentation</text>
+</svg>

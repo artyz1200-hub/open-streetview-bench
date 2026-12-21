@@ -128,6 +128,19 @@ def covered(points, imgs, radius):
     return np.isfinite(cKDTree(xy(imgs)).query(points[["x", "y"]].to_numpy(), distance_upper_bound=radius)[0])
 
 
+def first_seen(points, imgs, radius):
+    """Date of the oldest image within radius metres of each point, NaT if there is none. Images with a broken date are not used."""
+    out = np.full(len(points), np.datetime64("NaT"), "datetime64[ns]")
+    ok = imgs[imgs.date_ok]
+    if len(ok):
+        t = ok.captured_at.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy("datetime64[ns]")
+        near = cKDTree(xy(ok)).query_ball_point(points[["x", "y"]].to_numpy(), radius)
+        for i, j in enumerate(near):
+            if j:
+                out[i] = t[j].min()
+    return out
+
+
 def thin(points_xy, spacing, order):
     """Greedy thinning: walk through points in the given order, keep those at least spacing apart."""
     keep, tree_pts = [], np.empty((0, 2))

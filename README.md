@@ -2,6 +2,12 @@
 
 **Which open street photos and which segmentation model should you use to study a city?** We measured street coverage in 8 European city centres, compared photo pairs in 2 of them, and tested 3 models on labelled photos.
 
+<p align="center">
+  <a href="https://artyz1200-hub.github.io/open-streetview-bench/presentation/"><img src="assets/presentation.jpg" width="860" alt="A slide: the centre of Paris at night, seen from above. Streets glow white, blue and orange, and a line shows how Mapillary and Panoramax grew from 2012 to 2026."></a><br><br>
+  <a href="https://artyz1200-hub.github.io/open-streetview-bench/presentation/"><img src="assets/open_presentation.svg" height="56" alt="Open the presentation"></a><br>
+  <sub>"Same street. Different eyes." 13 slides, 8 minutes. Works in the browser, on a computer and on a phone.</sub>
+</p>
+
 ![Four little planets made from 360 degree street photos in Paris and Amsterdam. Each is half photo and half segmentation mask. Two come from Mapillary and two from Panoramax.](assets/hero.jpg)
 
 <sub>Each planet is one 360° photo wrapped into a ball. M = Mapillary, P = Panoramax. Colours: green = greenery, light blue = sky, sand = building, dark grey = ground, pink = vehicle, yellow = person. Photo credits: [ATTRIBUTION.md](ATTRIBUTION.md).</sub>
@@ -11,7 +17,7 @@
 1. **The best photo source depends on the city.** Panoramax covers 93% of the roads in our Paris window and Mapillary 81%. In Barcelona it is 7% against 73%.
 2. **In France, Panoramax is much fresher.** Photos from the last 3 years cover 87–92% of the roads there. For Mapillary it is 6–33%.
 3. **Models trained on street photos are more accurate.** On labelled CamVid photos Mask2Former reaches 85.2% mean IoU, SegFormer-B2 Cityscapes 83.9% and SegFormer-B2 ADE20K 78.1%. The gap between the first two is not clear: +1.3 [-0.6, +2.7] points.
-4. **Changing the photo source moves the greenery share more than changing the model.** At the same place it moves by 4.6 points on average for the source and 2.3 points for the model. The difference is +2.3 [+0.5, +4.8].
+4. **Two photos of the same place can differ more than two models on the same photo.** The largest gap comes from framing: at one place a big tree is in one photo and not in the other. Without this pair the difference between the two effects drops from +2.3 [+0.5, +4.8] to +1.2 [+0.3, +2.2] points. These data cannot show that the source itself is the reason.
 5. **The simple conclusion survived.** In these photos Paris has more greenery than Amsterdam in all 6 combinations of source and model. With two cities this is an easy test.
 
 > [!NOTE]
@@ -37,7 +43,7 @@
 
 ![Eight round night maps. Streets glow white where both sources have photos, blue for Mapillary only, orange for Panoramax only. The three French cities and Amsterdam are mostly white and orange, Vienna, Zagreb and Barcelona are mostly blue.](assets/night_maps.jpg)
 
-An [interactive map](docs/index.html) with all streets and photo pairs is in `docs/`. GitHub shows only its code, so download the file and open it in a browser, or turn on GitHub Pages for the `docs` folder.
+All streets and photo pairs are on an [interactive map](https://artyz1200-hub.github.io/open-streetview-bench/). The file is `docs/index.html`.
 
 | City | Photos M / P | Roads M / P, % | Footpaths M / P, % | Roads, last 3 years M / P, % | 360° M / P, % | Authors M / P | Shared places |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -110,11 +116,21 @@ Amsterdam alone looks different. In its 8 same-season places Mapillary shows mor
 
 ## Does the choice change the conclusion?
 
-![Left: median greenery of Paris and Amsterdam for six combinations of source and model, Paris is always higher. Right: swapping the source changes the greenery share more than swapping the model.](assets/conclusion.png)
+![Left: median greenery of Paris and Amsterdam for six combinations of source and model, Paris is always higher. Right: another photo of the same place changes the greenery share more than another model, but one pair makes about half of this gap.](assets/conclusion.png)
 
 - **The order did not change.** Paris is ahead of Amsterdam in all 6 combinations.
 - **The numbers did change.** With Mask2Former, Amsterdam has a median of 6.5% in Mapillary and 0.7% in Panoramax.
-- **The source matters more here.** The source effect is larger than the model effect by +2.3 [+0.5, +4.8] points. Do not mix sources without a check.
+- **Two photos can differ more than two models.** Another photo of the same place moves the greenery share by 4.6 points on average, another model on the same photo by 2.3 points.
+- **This is not proof of a source effect.** The table shows how fragile the difference is.
+
+| Places | n | Another photo | Another model | Difference, 95% interval |
+| --- | ---: | ---: | ---: | ---: |
+| Same season | 16 | 4.6 | 2.3 | +2.3 [+0.5, +4.8] |
+| Same season, without `Amsterdam_08` | 15 | 3.7 | 2.5 | +1.2 [+0.3, +2.2] |
+| Same season, same view confirmed | 13 | 4.8 | 2.3 | +2.5 [+0.3, +5.5] |
+| Same season, same view confirmed, different day | 9 | 4.1 | 3.0 | +1.1 [-0.2, +2.3] |
+
+About half of the difference comes from one pair, `Amsterdam_08`: 19% greenery against 1%. The same author took both photos on the same day. A large tree is in one photo and not in the other. That is camera position and framing, not a property of the source. In the other pairs the date and the light can differ too, and we cannot separate these reasons.
 
 These are 16 places in two windows. They do not tell you which city is greener.
 
@@ -148,7 +164,8 @@ Every choice and every change of plan is in [docs/decisions.md](docs/decisions.m
 - **CamVid is a narrow test.** It was filmed from a car in Cambridge, UK. Neighbouring frames look alike, so the true uncertainty is larger than the intervals. It has no water class in our test. Two of the three models were trained on street photos, which helps them here.
 - **The models differ in more than one way.** Mask2Former-L is about 8 times larger than SegFormer-B2. Only the two SegFormer models are a like-for-like test of the training data.
 - **Input size was not tested.** The Cityscapes and Vistas models were trained on larger photos and may do better with them.
-- **A source swap changes more than the source.** Camera position, date and light also change. That is what a user gets in practice, but it is not a pure camera effect.
+- **A source swap changes more than the source.** Camera position, framing, date and light also change. So the pairs cannot tell you if the source itself is the reason for a difference.
+- **Bare trees count as greenery.** The models paint a tree crown without leaves as greenery, together with the sky between the branches. You can see it in the March pair `Amsterdam_09` in [weave.jpg](assets/weave.jpg): Mask2Former gives 31% greenery for the Mapillary photo. So "greenery" here means vegetation in the frame, not leaves.
 - **Metadata can be wrong.** Some compass angles are clearly off. In a check by eye, 4 of 20 pairs did not show the same view. The AI coding assistant did this check, not a human annotator. Results without these pairs are in [source_differences.csv](results/source_differences.csv).
 - **Camera angle.** For 50% of the normal Panoramax photos in the pairs the camera angle is unknown.
 - **City centres only.** Each window is 1.5 x 1.5 km. This says nothing about suburbs or whole cities.
@@ -214,6 +231,8 @@ python scripts/run_models.py views
 python scripts/run_models.py canals
 python scripts/run_notebooks.py           # all four notebooks
 python scripts/make_hero.py
+python scripts/build_presentation.py     # data and pictures for the slides
+python scripts/shoot_presentation.py     # small slide pictures, needs playwright and Edge
 python scripts/build_readme.py
 ```
 

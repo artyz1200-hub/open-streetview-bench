@@ -1,0 +1,676 @@
+city,source,kind,year,covered_pct,only_broken_date_pct
+Paris,Mapillary,road,2012,3.680734,0.0
+Paris,Mapillary,road,2013,3.680734,0.0
+Paris,Mapillary,road,2014,4.534982,0.0
+Paris,Mapillary,road,2015,28.340628,0.0
+Paris,Mapillary,road,2016,35.681349,0.0
+Paris,Mapillary,road,2017,49.376755,0.0
+Paris,Mapillary,road,2018,54.580949,0.0
+Paris,Mapillary,road,2019,60.747324,0.0
+Paris,Mapillary,road,2020,69.12892,0.0
+Paris,Mapillary,road,2021,72.766929,0.0
+Paris,Mapillary,road,2022,76.353907,0.0
+Paris,Mapillary,road,2023,76.810365,0.0
+Paris,Mapillary,road,2024,80.830201,0.0
+Paris,Mapillary,road,2025,80.830201,0.0
+Paris,Mapillary,road,2026,81.189682,0.0
+Paris,Mapillary,footpath,2012,5.051535,0.018747
+Paris,Mapillary,footpath,2013,5.051535,0.018747
+Paris,Mapillary,footpath,2014,6.101449,0.018747
+Paris,Mapillary,footpath,2015,27.243478,0.018747
+Paris,Mapillary,footpath,2016,34.017717,0.018747
+Paris,Mapillary,footpath,2017,44.589451,0.018747
+Paris,Mapillary,footpath,2018,50.282828,0.018747
+Paris,Mapillary,footpath,2019,56.788862,0.018747
+Paris,Mapillary,footpath,2020,64.222522,0.018747
+Paris,Mapillary,footpath,2021,68.039009,0.018747
+Paris,Mapillary,footpath,2022,71.285319,0.018747
+Paris,Mapillary,footpath,2023,71.785823,0.018747
+Paris,Mapillary,footpath,2024,75.041813,0.018747
+Paris,Mapillary,footpath,2025,75.049371,0.018747
+Paris,Mapillary,footpath,2026,75.46373,0.018747
+Paris,Mapillary,all streets,2012,4.662619,0.013428
+Paris,Mapillary,all streets,2013,4.662619,0.013428
+Paris,Mapillary,all streets,2014,5.65702,0.013428
+Paris,Mapillary,all streets,2015,27.554755,0.013428
+Paris,Mapillary,all streets,2016,34.489714,0.013428
+Paris,Mapillary,all streets,2017,45.947679,0.013428
+Paris,Mapillary,all streets,2018,51.502268,0.013428
+Paris,Mapillary,all streets,2019,57.911935,0.013428
+Paris,Mapillary,all streets,2020,65.614539,0.013428
+Paris,Mapillary,all streets,2021,69.380389,0.013428
+Paris,Mapillary,all streets,2022,72.723351,0.013428
+Paris,Mapillary,all streets,2023,73.211359,0.013428
+Paris,Mapillary,all streets,2024,76.684063,0.013428
+Paris,Mapillary,all streets,2025,76.689477,0.013428
+Paris,Mapillary,all streets,2026,77.088266,0.013428
+Paris,Panoramax,road,2012,0.0,0.0
+Paris,Panoramax,road,2013,0.0,0.0
+Paris,Panoramax,road,2014,0.307545,0.0
+Paris,Panoramax,road,2015,0.307545,0.0
+Paris,Panoramax,road,2016,1.228087,0.0
+Paris,Panoramax,road,2017,8.830763,0.0
+Paris,Panoramax,road,2018,13.660404,0.0
+Paris,Panoramax,road,2019,15.976305,0.0
+Paris,Panoramax,road,2020,21.93679,0.0
+Paris,Panoramax,road,2021,23.930578,0.0
+Paris,Panoramax,road,2022,26.952734,0.0
+Paris,Panoramax,road,2023,40.402052,0.0
+Paris,Panoramax,road,2024,70.335192,0.0
+Paris,Panoramax,road,2025,91.55414,0.0
+Paris,Panoramax,road,2026,92.516759,0.0
+Paris,Panoramax,footpath,2012,0.0,0.0
+Paris,Panoramax,footpath,2013,0.0,0.0
+Paris,Panoramax,footpath,2014,0.249977,0.0
+Paris,Panoramax,footpath,2015,0.249977,0.0
+Paris,Panoramax,footpath,2016,1.785328,0.0
+Paris,Panoramax,footpath,2017,5.87263,0.0
+Paris,Panoramax,footpath,2018,10.372687,0.0
+Paris,Panoramax,footpath,2019,12.033168,0.0
+Paris,Panoramax,footpath,2020,17.977526,0.0
+Paris,Panoramax,footpath,2021,20.062063,0.0
+Paris,Panoramax,footpath,2022,24.501411,0.0
+Paris,Panoramax,footpath,2023,36.525034,0.0
+Paris,Panoramax,footpath,2024,65.007549,0.0
+Paris,Panoramax,footpath,2025,87.571309,0.0
+Paris,Panoramax,footpath,2026,89.495594,0.0
+Paris,Panoramax,all streets,2012,0.0,0.0
+Paris,Panoramax,all streets,2013,0.0,0.0
+Paris,Panoramax,all streets,2014,0.26631,0.0
+Paris,Panoramax,all streets,2015,0.26631,0.0
+Paris,Panoramax,all streets,2016,1.627231,0.0
+Paris,Panoramax,all streets,2017,6.711896,0.0
+Paris,Panoramax,all streets,2018,11.305461,0.0
+Paris,Panoramax,all streets,2019,13.151894,0.0
+Paris,Panoramax,all streets,2020,19.100827,0.0
+Paris,Panoramax,all streets,2021,21.159617,0.0
+Paris,Panoramax,all streets,2022,25.196887,0.0
+Paris,Panoramax,all streets,2023,37.625001,0.0
+Paris,Panoramax,all streets,2024,66.519079,0.0
+Paris,Panoramax,all streets,2025,88.701296,0.0
+Paris,Panoramax,all streets,2026,90.352743,0.0
+Lyon,Mapillary,road,2012,1.200382,0.0
+Lyon,Mapillary,road,2013,1.200382,0.0
+Lyon,Mapillary,road,2014,1.200382,0.0
+Lyon,Mapillary,road,2015,7.891729,0.0
+Lyon,Mapillary,road,2016,10.17136,0.0
+Lyon,Mapillary,road,2017,42.415478,0.0
+Lyon,Mapillary,road,2018,53.601576,0.0
+Lyon,Mapillary,road,2019,67.014458,0.0
+Lyon,Mapillary,road,2020,71.382528,0.0
+Lyon,Mapillary,road,2021,71.544757,0.0
+Lyon,Mapillary,road,2022,71.544757,0.0
+Lyon,Mapillary,road,2023,73.257689,0.0
+Lyon,Mapillary,road,2024,73.257689,0.0
+Lyon,Mapillary,road,2025,73.334294,0.0
+Lyon,Mapillary,road,2026,73.334294,0.0
+Lyon,Mapillary,footpath,2012,1.451421,0.02209
+Lyon,Mapillary,footpath,2013,1.451421,0.02209
+Lyon,Mapillary,footpath,2014,1.574113,0.02209
+Lyon,Mapillary,footpath,2015,7.214755,0.02209
+Lyon,Mapillary,footpath,2016,10.205282,0.02209
+Lyon,Mapillary,footpath,2017,38.492819,0.02209
+Lyon,Mapillary,footpath,2018,48.589802,0.02209
+Lyon,Mapillary,footpath,2019,62.250519,0.02209
+Lyon,Mapillary,footpath,2020,67.139547,0.02209
+Lyon,Mapillary,footpath,2021,68.296771,0.02209
+Lyon,Mapillary,footpath,2022,68.296771,0.02209
+Lyon,Mapillary,footpath,2023,69.238691,0.02209
+Lyon,Mapillary,footpath,2024,69.238691,0.02209
+Lyon,Mapillary,footpath,2025,69.260327,0.02209
+Lyon,Mapillary,footpath,2026,69.260327,0.02209
+Lyon,Mapillary,all streets,2012,1.374797,0.015348
+Lyon,Mapillary,all streets,2013,1.374797,0.015348
+Lyon,Mapillary,all streets,2014,1.460041,0.015348
+Lyon,Mapillary,all streets,2015,7.421386,0.015348
+Lyon,Mapillary,all streets,2016,10.194928,0.015348
+Lyon,Mapillary,all streets,2017,39.690118,0.015348
+Lyon,Mapillary,all streets,2018,50.119528,0.015348
+Lyon,Mapillary,all streets,2019,63.704599,0.015348
+Lyon,Mapillary,all streets,2020,68.434617,0.015348
+Lyon,Mapillary,all streets,2021,69.288142,0.015348
+Lyon,Mapillary,all streets,2022,69.288142,0.015348
+Lyon,Mapillary,all streets,2023,70.465395,0.015348
+Lyon,Mapillary,all streets,2024,70.465395,0.015348
+Lyon,Mapillary,all streets,2025,70.503809,0.015348
+Lyon,Mapillary,all streets,2026,70.503809,0.015348
+Lyon,Panoramax,road,2012,0.0,0.0
+Lyon,Panoramax,road,2013,0.0,0.0
+Lyon,Panoramax,road,2014,0.0,0.0
+Lyon,Panoramax,road,2015,0.0,0.0
+Lyon,Panoramax,road,2016,0.229734,0.0
+Lyon,Panoramax,road,2017,8.434984,0.0
+Lyon,Panoramax,road,2018,11.904853,0.0
+Lyon,Panoramax,road,2019,11.904853,0.0
+Lyon,Panoramax,road,2020,12.402033,0.0
+Lyon,Panoramax,road,2021,12.402033,0.0
+Lyon,Panoramax,road,2022,79.285614,0.0
+Lyon,Panoramax,road,2023,84.0372,0.0
+Lyon,Panoramax,road,2024,84.796475,0.0
+Lyon,Panoramax,road,2025,93.656945,0.0
+Lyon,Panoramax,road,2026,93.811835,0.0
+Lyon,Panoramax,footpath,2012,0.0,0.0
+Lyon,Panoramax,footpath,2013,0.0,0.0
+Lyon,Panoramax,footpath,2014,0.075247,0.0
+Lyon,Panoramax,footpath,2015,0.075247,0.0
+Lyon,Panoramax,footpath,2016,0.366031,0.0
+Lyon,Panoramax,footpath,2017,7.288707,0.0
+Lyon,Panoramax,footpath,2018,9.832466,0.0
+Lyon,Panoramax,footpath,2019,9.832466,0.0
+Lyon,Panoramax,footpath,2020,10.287755,0.0
+Lyon,Panoramax,footpath,2021,10.287755,0.0
+Lyon,Panoramax,footpath,2022,62.948112,0.0
+Lyon,Panoramax,footpath,2023,71.571034,0.0
+Lyon,Panoramax,footpath,2024,72.49462,0.0
+Lyon,Panoramax,footpath,2025,86.140929,0.0
+Lyon,Panoramax,footpath,2026,86.825716,0.0
+Lyon,Panoramax,all streets,2012,0.0,0.0
+Lyon,Panoramax,all streets,2013,0.0,0.0
+Lyon,Panoramax,all streets,2014,0.05228,0.0
+Lyon,Panoramax,all streets,2015,0.05228,0.0
+Lyon,Panoramax,all streets,2016,0.32443,0.0
+Lyon,Panoramax,all streets,2017,7.638581,0.0
+Lyon,Panoramax,all streets,2018,10.465013,0.0
+Lyon,Panoramax,all streets,2019,10.465013,0.0
+Lyon,Panoramax,all streets,2020,10.933089,0.0
+Lyon,Panoramax,all streets,2021,10.933089,0.0
+Lyon,Panoramax,all streets,2022,67.934749,0.0
+Lyon,Panoramax,all streets,2023,75.376037,0.0
+Lyon,Panoramax,all streets,2024,76.249471,0.0
+Lyon,Panoramax,all streets,2025,88.435015,0.0
+Lyon,Panoramax,all streets,2026,88.958064,0.0
+Strasbourg,Mapillary,road,2012,4.188294,0.0
+Strasbourg,Mapillary,road,2013,4.188294,0.0
+Strasbourg,Mapillary,road,2014,5.619511,0.0
+Strasbourg,Mapillary,road,2015,15.643159,0.0
+Strasbourg,Mapillary,road,2016,20.958075,0.0
+Strasbourg,Mapillary,road,2017,64.185812,0.0
+Strasbourg,Mapillary,road,2018,64.807648,0.0
+Strasbourg,Mapillary,road,2019,65.081347,0.0
+Strasbourg,Mapillary,road,2020,65.210813,0.0
+Strasbourg,Mapillary,road,2021,67.771613,0.0
+Strasbourg,Mapillary,road,2022,68.66363,0.0
+Strasbourg,Mapillary,road,2023,70.155821,0.0
+Strasbourg,Mapillary,road,2024,70.819412,0.0
+Strasbourg,Mapillary,road,2025,71.416056,0.0
+Strasbourg,Mapillary,road,2026,72.041024,0.0
+Strasbourg,Mapillary,footpath,2012,6.081499,0.0
+Strasbourg,Mapillary,footpath,2013,6.081499,0.0
+Strasbourg,Mapillary,footpath,2014,7.991698,0.0
+Strasbourg,Mapillary,footpath,2015,19.745749,0.0
+Strasbourg,Mapillary,footpath,2016,27.363769,0.0
+Strasbourg,Mapillary,footpath,2017,61.16879,0.0
+Strasbourg,Mapillary,footpath,2018,64.24765,0.0
+Strasbourg,Mapillary,footpath,2019,65.44351,0.0
+Strasbourg,Mapillary,footpath,2020,67.486059,0.0
+Strasbourg,Mapillary,footpath,2021,67.759061,0.0
+Strasbourg,Mapillary,footpath,2022,69.060393,0.0
+Strasbourg,Mapillary,footpath,2023,69.888579,0.0
+Strasbourg,Mapillary,footpath,2024,70.526476,0.0
+Strasbourg,Mapillary,footpath,2025,71.686095,0.0
+Strasbourg,Mapillary,footpath,2026,73.926926,0.0
+Strasbourg,Mapillary,all streets,2012,5.218879,0.0
+Strasbourg,Mapillary,all streets,2013,5.218879,0.0
+Strasbourg,Mapillary,all streets,2014,6.910835,0.0
+Strasbourg,Mapillary,all streets,2015,17.876446,0.0
+Strasbourg,Mapillary,all streets,2016,24.445079,0.0
+Strasbourg,Mapillary,all streets,2017,62.543465,0.0
+Strasbourg,Mapillary,all streets,2018,64.502808,0.0
+Strasbourg,Mapillary,all streets,2019,65.278494,0.0
+Strasbourg,Mapillary,all streets,2020,66.449366,0.0
+Strasbourg,Mapillary,all streets,2021,67.76478,0.0
+Strasbourg,Mapillary,all streets,2022,68.879611,0.0
+Strasbourg,Mapillary,all streets,2023,70.010345,0.0
+Strasbourg,Mapillary,all streets,2024,70.659949,0.0
+Strasbourg,Mapillary,all streets,2025,71.563055,0.0
+Strasbourg,Mapillary,all streets,2026,73.067634,0.0
+Strasbourg,Panoramax,road,2012,0.0,0.0
+Strasbourg,Panoramax,road,2013,0.0,0.0
+Strasbourg,Panoramax,road,2014,0.0,0.0
+Strasbourg,Panoramax,road,2015,0.0,0.0
+Strasbourg,Panoramax,road,2016,0.0,0.0
+Strasbourg,Panoramax,road,2017,0.0,0.0
+Strasbourg,Panoramax,road,2018,0.0,0.0
+Strasbourg,Panoramax,road,2019,0.0,0.0
+Strasbourg,Panoramax,road,2020,55.641773,0.0
+Strasbourg,Panoramax,road,2021,90.368619,0.0
+Strasbourg,Panoramax,road,2022,93.446382,0.0
+Strasbourg,Panoramax,road,2023,93.86067,0.0
+Strasbourg,Panoramax,road,2024,94.061045,0.0
+Strasbourg,Panoramax,road,2025,94.628498,0.0
+Strasbourg,Panoramax,road,2026,94.673733,0.0
+Strasbourg,Panoramax,footpath,2012,0.0,0.0
+Strasbourg,Panoramax,footpath,2013,0.0,0.0
+Strasbourg,Panoramax,footpath,2014,0.0,0.0
+Strasbourg,Panoramax,footpath,2015,0.0,0.0
+Strasbourg,Panoramax,footpath,2016,0.0,0.0
+Strasbourg,Panoramax,footpath,2017,0.0,0.0
+Strasbourg,Panoramax,footpath,2018,0.0,0.0
+Strasbourg,Panoramax,footpath,2019,0.0,0.0
+Strasbourg,Panoramax,footpath,2020,56.029506,0.0
+Strasbourg,Panoramax,footpath,2021,82.643429,0.0
+Strasbourg,Panoramax,footpath,2022,86.130564,0.0
+Strasbourg,Panoramax,footpath,2023,86.935021,0.0
+Strasbourg,Panoramax,footpath,2024,87.389423,0.0
+Strasbourg,Panoramax,footpath,2025,88.540645,0.0
+Strasbourg,Panoramax,footpath,2026,88.613759,0.0
+Strasbourg,Panoramax,all streets,2012,0.0,0.0
+Strasbourg,Panoramax,all streets,2013,0.0,0.0
+Strasbourg,Panoramax,all streets,2014,0.0,0.0
+Strasbourg,Panoramax,all streets,2015,0.0,0.0
+Strasbourg,Panoramax,all streets,2016,0.0,0.0
+Strasbourg,Panoramax,all streets,2017,0.0,0.0
+Strasbourg,Panoramax,all streets,2018,0.0,0.0
+Strasbourg,Panoramax,all streets,2019,0.0,0.0
+Strasbourg,Panoramax,all streets,2020,55.852839,0.0
+Strasbourg,Panoramax,all streets,2021,86.163334,0.0
+Strasbourg,Panoramax,all streets,2022,89.463943,0.0
+Strasbourg,Panoramax,all streets,2023,90.090623,0.0
+Strasbourg,Panoramax,all streets,2024,90.42928,0.0
+Strasbourg,Panoramax,all streets,2025,91.314514,0.0
+Strasbourg,Panoramax,all streets,2026,91.374925,0.0
+Berlin,Panoramax,road,2012,0.0,0.0
+Berlin,Panoramax,road,2013,0.0,0.0
+Berlin,Panoramax,road,2014,0.0,0.0
+Berlin,Panoramax,road,2015,0.0,0.0
+Berlin,Panoramax,road,2016,0.0,0.0
+Berlin,Panoramax,road,2017,0.0,0.0
+Berlin,Panoramax,road,2018,0.0,0.0
+Berlin,Panoramax,road,2019,0.0,0.0
+Berlin,Panoramax,road,2020,0.0,0.0
+Berlin,Panoramax,road,2021,0.0,0.0
+Berlin,Panoramax,road,2022,0.0,0.0
+Berlin,Panoramax,road,2023,0.0,0.0
+Berlin,Panoramax,road,2024,0.321938,0.0
+Berlin,Panoramax,road,2025,0.402384,0.0
+Berlin,Panoramax,road,2026,1.479716,0.0
+Berlin,Panoramax,footpath,2012,0.0,0.0
+Berlin,Panoramax,footpath,2013,0.0,0.0
+Berlin,Panoramax,footpath,2014,0.0,0.0
+Berlin,Panoramax,footpath,2015,0.0,0.0
+Berlin,Panoramax,footpath,2016,0.14339,0.0
+Berlin,Panoramax,footpath,2017,0.14339,0.0
+Berlin,Panoramax,footpath,2018,0.14339,0.0
+Berlin,Panoramax,footpath,2019,0.14339,0.0
+Berlin,Panoramax,footpath,2020,0.14339,0.0
+Berlin,Panoramax,footpath,2021,0.14339,0.0
+Berlin,Panoramax,footpath,2022,0.14339,0.0
+Berlin,Panoramax,footpath,2023,0.14339,0.0
+Berlin,Panoramax,footpath,2024,0.246107,0.0
+Berlin,Panoramax,footpath,2025,0.381913,0.0
+Berlin,Panoramax,footpath,2026,1.768239,0.0
+Berlin,Panoramax,all streets,2012,0.0,0.0
+Berlin,Panoramax,all streets,2013,0.0,0.0
+Berlin,Panoramax,all streets,2014,0.0,0.0
+Berlin,Panoramax,all streets,2015,0.0,0.0
+Berlin,Panoramax,all streets,2016,0.095592,0.0
+Berlin,Panoramax,all streets,2017,0.095592,0.0
+Berlin,Panoramax,all streets,2018,0.095592,0.0
+Berlin,Panoramax,all streets,2019,0.095592,0.0
+Berlin,Panoramax,all streets,2020,0.095592,0.0
+Berlin,Panoramax,all streets,2021,0.095592,0.0
+Berlin,Panoramax,all streets,2022,0.095592,0.0
+Berlin,Panoramax,all streets,2023,0.095592,0.0
+Berlin,Panoramax,all streets,2024,0.271385,0.0
+Berlin,Panoramax,all streets,2025,0.388737,0.0
+Berlin,Panoramax,all streets,2026,1.672062,0.0
+Amsterdam,Mapillary,road,2012,18.701038,0.0
+Amsterdam,Mapillary,road,2013,19.537579,0.0
+Amsterdam,Mapillary,road,2014,19.739277,0.0
+Amsterdam,Mapillary,road,2015,25.769247,0.0
+Amsterdam,Mapillary,road,2016,86.115818,0.0
+Amsterdam,Mapillary,road,2017,92.277869,0.0
+Amsterdam,Mapillary,road,2018,92.277869,0.0
+Amsterdam,Mapillary,road,2019,93.225236,0.0
+Amsterdam,Mapillary,road,2020,93.263356,0.0
+Amsterdam,Mapillary,road,2021,93.517319,0.0
+Amsterdam,Mapillary,road,2022,93.642519,0.0
+Amsterdam,Mapillary,road,2023,98.336401,0.0
+Amsterdam,Mapillary,road,2024,98.395114,0.0
+Amsterdam,Mapillary,road,2025,98.764986,0.0
+Amsterdam,Mapillary,road,2026,98.785211,0.0
+Amsterdam,Mapillary,footpath,2012,15.520868,0.0
+Amsterdam,Mapillary,footpath,2013,16.199781,0.0
+Amsterdam,Mapillary,footpath,2014,16.669374,0.0
+Amsterdam,Mapillary,footpath,2015,24.741511,0.0
+Amsterdam,Mapillary,footpath,2016,65.825262,0.0
+Amsterdam,Mapillary,footpath,2017,75.375491,0.0
+Amsterdam,Mapillary,footpath,2018,75.395751,0.0
+Amsterdam,Mapillary,footpath,2019,76.762499,0.0
+Amsterdam,Mapillary,footpath,2020,76.824527,0.0
+Amsterdam,Mapillary,footpath,2021,77.288806,0.0
+Amsterdam,Mapillary,footpath,2022,78.958125,0.0
+Amsterdam,Mapillary,footpath,2023,89.432751,0.0
+Amsterdam,Mapillary,footpath,2024,89.867728,0.0
+Amsterdam,Mapillary,footpath,2025,92.211204,0.0
+Amsterdam,Mapillary,footpath,2026,92.523997,0.0
+Amsterdam,Mapillary,all streets,2012,17.174242,0.0
+Amsterdam,Mapillary,all streets,2013,17.935107,0.0
+Amsterdam,Mapillary,all streets,2014,18.265421,0.0
+Amsterdam,Mapillary,all streets,2015,25.275833,0.0
+Amsterdam,Mapillary,all streets,2016,76.374348,0.0
+Amsterdam,Mapillary,all streets,2017,84.163059,0.0
+Amsterdam,Mapillary,all streets,2018,84.172786,0.0
+Amsterdam,Mapillary,all streets,2019,85.321497,0.0
+Amsterdam,Mapillary,all streets,2020,85.371096,0.0
+Amsterdam,Mapillary,all streets,2021,85.726031,0.0
+Amsterdam,Mapillary,all streets,2022,86.592561,0.0
+Amsterdam,Mapillary,all streets,2023,94.06177,0.0
+Amsterdam,Mapillary,all streets,2024,94.301127,0.0
+Amsterdam,Mapillary,all streets,2025,95.618524,0.0
+Amsterdam,Mapillary,all streets,2026,95.77921,0.0
+Amsterdam,Panoramax,road,2012,0.0,0.0
+Amsterdam,Panoramax,road,2013,0.0,0.0
+Amsterdam,Panoramax,road,2014,0.0,0.0
+Amsterdam,Panoramax,road,2015,0.0,0.0
+Amsterdam,Panoramax,road,2016,0.0,0.0
+Amsterdam,Panoramax,road,2017,0.118823,0.0
+Amsterdam,Panoramax,road,2018,0.118823,0.0
+Amsterdam,Panoramax,road,2019,0.118823,0.0
+Amsterdam,Panoramax,road,2020,0.118823,0.0
+Amsterdam,Panoramax,road,2021,0.118823,0.0
+Amsterdam,Panoramax,road,2022,0.118823,0.0
+Amsterdam,Panoramax,road,2023,67.429696,0.0
+Amsterdam,Panoramax,road,2024,74.952945,0.0
+Amsterdam,Panoramax,road,2025,99.012892,0.0
+Amsterdam,Panoramax,road,2026,99.012892,0.0
+Amsterdam,Panoramax,footpath,2012,0.0,0.0
+Amsterdam,Panoramax,footpath,2013,0.0,0.0
+Amsterdam,Panoramax,footpath,2014,0.0,0.0
+Amsterdam,Panoramax,footpath,2015,0.0,0.0
+Amsterdam,Panoramax,footpath,2016,0.0,0.0
+Amsterdam,Panoramax,footpath,2017,0.141003,0.0
+Amsterdam,Panoramax,footpath,2018,0.141003,0.0
+Amsterdam,Panoramax,footpath,2019,0.141003,0.0
+Amsterdam,Panoramax,footpath,2020,0.141003,0.0
+Amsterdam,Panoramax,footpath,2021,0.141003,0.0
+Amsterdam,Panoramax,footpath,2022,0.141003,0.0
+Amsterdam,Panoramax,footpath,2023,27.312447,0.0
+Amsterdam,Panoramax,footpath,2024,38.555088,0.0
+Amsterdam,Panoramax,footpath,2025,77.350112,0.0
+Amsterdam,Panoramax,footpath,2026,77.43838,0.0
+Amsterdam,Panoramax,all streets,2012,0.0,0.0
+Amsterdam,Panoramax,all streets,2013,0.0,0.0
+Amsterdam,Panoramax,all streets,2014,0.0,0.0
+Amsterdam,Panoramax,all streets,2015,0.0,0.0
+Amsterdam,Panoramax,all streets,2016,0.0,0.0
+Amsterdam,Panoramax,all streets,2017,0.129472,0.0
+Amsterdam,Panoramax,all streets,2018,0.129472,0.0
+Amsterdam,Panoramax,all streets,2019,0.129472,0.0
+Amsterdam,Panoramax,all streets,2020,0.129472,0.0
+Amsterdam,Panoramax,all streets,2021,0.129472,0.0
+Amsterdam,Panoramax,all streets,2022,0.129472,0.0
+Amsterdam,Panoramax,all streets,2023,48.169457,0.0
+Amsterdam,Panoramax,all streets,2024,57.478381,0.0
+Amsterdam,Panoramax,all streets,2025,88.61262,0.0
+Amsterdam,Panoramax,all streets,2026,88.654997,0.0
+Vienna,Mapillary,road,2012,3.466517,0.0
+Vienna,Mapillary,road,2013,3.615239,0.0
+Vienna,Mapillary,road,2014,21.977617,0.0
+Vienna,Mapillary,road,2015,61.561685,0.0
+Vienna,Mapillary,road,2016,65.677077,0.0
+Vienna,Mapillary,road,2017,69.509511,0.0
+Vienna,Mapillary,road,2018,72.977868,0.0
+Vienna,Mapillary,road,2019,76.068631,0.0
+Vienna,Mapillary,road,2020,94.795534,0.0
+Vienna,Mapillary,road,2021,95.050499,0.0
+Vienna,Mapillary,road,2022,95.371144,0.0
+Vienna,Mapillary,road,2023,95.616032,0.0
+Vienna,Mapillary,road,2024,95.834124,0.0
+Vienna,Mapillary,road,2025,95.855278,0.0
+Vienna,Mapillary,road,2026,95.919777,0.0
+Vienna,Mapillary,footpath,2012,5.298128,0.0
+Vienna,Mapillary,footpath,2013,5.550974,0.0
+Vienna,Mapillary,footpath,2014,21.540532,0.0
+Vienna,Mapillary,footpath,2015,58.679717,0.0
+Vienna,Mapillary,footpath,2016,62.897766,0.0
+Vienna,Mapillary,footpath,2017,65.299294,0.0
+Vienna,Mapillary,footpath,2018,69.625282,0.0
+Vienna,Mapillary,footpath,2019,73.814424,0.0
+Vienna,Mapillary,footpath,2020,92.248288,0.0
+Vienna,Mapillary,footpath,2021,92.563957,0.0
+Vienna,Mapillary,footpath,2022,92.900468,0.0
+Vienna,Mapillary,footpath,2023,93.21146,0.0
+Vienna,Mapillary,footpath,2024,94.185925,0.0
+Vienna,Mapillary,footpath,2025,94.254988,0.0
+Vienna,Mapillary,footpath,2026,94.310586,0.0
+Vienna,Mapillary,all streets,2012,4.755366,0.0
+Vienna,Mapillary,all streets,2013,4.977357,0.0
+Vienna,Mapillary,all streets,2014,21.670053,0.0
+Vienna,Mapillary,all streets,2015,59.533732,0.0
+Vienna,Mapillary,all streets,2016,63.72136,0.0
+Vienna,Mapillary,all streets,2017,66.546909,0.0
+Vienna,Mapillary,all streets,2018,70.618755,0.0
+Vienna,Mapillary,all streets,2019,74.482414,0.0
+Vienna,Mapillary,all streets,2020,93.003114,0.0
+Vienna,Mapillary,all streets,2021,93.300795,0.0
+Vienna,Mapillary,all streets,2022,93.632605,0.0
+Vienna,Mapillary,all streets,2023,93.924008,0.0
+Vienna,Mapillary,all streets,2024,94.674336,0.0
+Vienna,Mapillary,all streets,2025,94.729202,0.0
+Vienna,Mapillary,all streets,2026,94.787438,0.0
+Vienna,Panoramax,road,2012,0.0,0.0
+Vienna,Panoramax,road,2013,0.0,0.0
+Vienna,Panoramax,road,2014,0.0,0.0
+Vienna,Panoramax,road,2015,0.0,0.0
+Vienna,Panoramax,road,2016,0.0,0.0
+Vienna,Panoramax,road,2017,0.0,0.0
+Vienna,Panoramax,road,2018,0.0,0.0
+Vienna,Panoramax,road,2019,0.0,0.0
+Vienna,Panoramax,road,2020,0.0,0.0
+Vienna,Panoramax,road,2021,1.857847,0.0
+Vienna,Panoramax,road,2022,3.44322,0.0
+Vienna,Panoramax,road,2023,3.44322,0.0
+Vienna,Panoramax,road,2024,3.465558,0.0
+Vienna,Panoramax,road,2025,3.531864,0.0
+Vienna,Panoramax,road,2026,7.054724,0.0
+Vienna,Panoramax,footpath,2012,0.0,0.0
+Vienna,Panoramax,footpath,2013,0.0,0.0
+Vienna,Panoramax,footpath,2014,0.0,0.0
+Vienna,Panoramax,footpath,2015,0.0,0.0
+Vienna,Panoramax,footpath,2016,0.0,0.0
+Vienna,Panoramax,footpath,2017,0.0,0.0
+Vienna,Panoramax,footpath,2018,0.0,0.0
+Vienna,Panoramax,footpath,2019,0.0,0.0
+Vienna,Panoramax,footpath,2020,0.0,0.0
+Vienna,Panoramax,footpath,2021,1.843263,0.0
+Vienna,Panoramax,footpath,2022,3.9482,0.0
+Vienna,Panoramax,footpath,2023,3.9482,0.0
+Vienna,Panoramax,footpath,2024,3.986323,0.0
+Vienna,Panoramax,footpath,2025,4.294332,0.0
+Vienna,Panoramax,footpath,2026,8.998345,0.0
+Vienna,Panoramax,all streets,2012,0.0,0.0
+Vienna,Panoramax,all streets,2013,0.0,0.0
+Vienna,Panoramax,all streets,2014,0.0,0.0
+Vienna,Panoramax,all streets,2015,0.0,0.0
+Vienna,Panoramax,all streets,2016,0.0,0.0
+Vienna,Panoramax,all streets,2017,0.0,0.0
+Vienna,Panoramax,all streets,2018,0.0,0.0
+Vienna,Panoramax,all streets,2019,0.0,0.0
+Vienna,Panoramax,all streets,2020,0.0,0.0
+Vienna,Panoramax,all streets,2021,1.847585,0.0
+Vienna,Panoramax,all streets,2022,3.798559,0.0
+Vienna,Panoramax,all streets,2023,3.798559,0.0
+Vienna,Panoramax,all streets,2024,3.832005,0.0
+Vienna,Panoramax,all streets,2025,4.06839,0.0
+Vienna,Panoramax,all streets,2026,8.422391,0.0
+Zagreb,Mapillary,road,2012,0.199268,0.0
+Zagreb,Mapillary,road,2013,0.199268,0.0
+Zagreb,Mapillary,road,2014,28.034477,0.0
+Zagreb,Mapillary,road,2015,45.55794,0.0
+Zagreb,Mapillary,road,2016,47.566424,0.0
+Zagreb,Mapillary,road,2017,53.580773,0.0
+Zagreb,Mapillary,road,2018,57.246315,0.0
+Zagreb,Mapillary,road,2019,59.408806,0.0
+Zagreb,Mapillary,road,2020,59.527932,0.0
+Zagreb,Mapillary,road,2021,60.372589,0.0
+Zagreb,Mapillary,road,2022,61.932364,0.0
+Zagreb,Mapillary,road,2023,62.480468,0.0
+Zagreb,Mapillary,road,2024,63.874582,0.0
+Zagreb,Mapillary,road,2025,64.360707,0.0
+Zagreb,Mapillary,road,2026,64.475905,0.0
+Zagreb,Mapillary,footpath,2012,0.192407,0.0
+Zagreb,Mapillary,footpath,2013,0.192407,0.0
+Zagreb,Mapillary,footpath,2014,25.628944,0.0
+Zagreb,Mapillary,footpath,2015,45.120791,0.0
+Zagreb,Mapillary,footpath,2016,47.434607,0.0
+Zagreb,Mapillary,footpath,2017,57.258695,0.0
+Zagreb,Mapillary,footpath,2018,62.430893,0.0
+Zagreb,Mapillary,footpath,2019,64.553204,0.0
+Zagreb,Mapillary,footpath,2020,64.568693,0.0
+Zagreb,Mapillary,footpath,2021,65.218631,0.0
+Zagreb,Mapillary,footpath,2022,67.110362,0.0
+Zagreb,Mapillary,footpath,2023,67.844047,0.0
+Zagreb,Mapillary,footpath,2024,69.113606,0.0
+Zagreb,Mapillary,footpath,2025,69.743441,0.0
+Zagreb,Mapillary,footpath,2026,69.809933,0.0
+Zagreb,Mapillary,all streets,2012,0.194808,0.0
+Zagreb,Mapillary,all streets,2013,0.194808,0.0
+Zagreb,Mapillary,all streets,2014,26.470924,0.0
+Zagreb,Mapillary,all streets,2015,45.273801,0.0
+Zagreb,Mapillary,all streets,2016,47.480746,0.0
+Zagreb,Mapillary,all streets,2017,55.971356,0.0
+Zagreb,Mapillary,all streets,2018,60.616198,0.0
+Zagreb,Mapillary,all streets,2019,62.752572,0.0
+Zagreb,Mapillary,all streets,2020,62.804336,0.0
+Zagreb,Mapillary,all streets,2021,63.522429,0.0
+Zagreb,Mapillary,all streets,2022,65.297969,0.0
+Zagreb,Mapillary,all streets,2023,65.966698,0.0
+Zagreb,Mapillary,all streets,2024,67.279853,0.0
+Zagreb,Mapillary,all streets,2025,67.859387,0.0
+Zagreb,Mapillary,all streets,2026,67.942927,0.0
+Zagreb,Panoramax,road,2012,0.0,0.0
+Zagreb,Panoramax,road,2013,0.0,0.0
+Zagreb,Panoramax,road,2014,0.0,0.0
+Zagreb,Panoramax,road,2015,0.0,0.0
+Zagreb,Panoramax,road,2016,0.0,0.0
+Zagreb,Panoramax,road,2017,0.0,0.0
+Zagreb,Panoramax,road,2018,0.0,0.0
+Zagreb,Panoramax,road,2019,0.0,0.0
+Zagreb,Panoramax,road,2020,0.0,0.0
+Zagreb,Panoramax,road,2021,6.686788,0.0
+Zagreb,Panoramax,road,2022,6.686788,0.0
+Zagreb,Panoramax,road,2023,10.647583,0.0
+Zagreb,Panoramax,road,2024,12.071015,0.0
+Zagreb,Panoramax,road,2025,17.707654,0.0
+Zagreb,Panoramax,road,2026,35.912503,0.0
+Zagreb,Panoramax,footpath,2012,0.0,0.0
+Zagreb,Panoramax,footpath,2013,0.0,0.0
+Zagreb,Panoramax,footpath,2014,0.0,0.0
+Zagreb,Panoramax,footpath,2015,0.0,0.0
+Zagreb,Panoramax,footpath,2016,0.0,0.0
+Zagreb,Panoramax,footpath,2017,0.0,0.0
+Zagreb,Panoramax,footpath,2018,0.0,0.0
+Zagreb,Panoramax,footpath,2019,0.0,0.0
+Zagreb,Panoramax,footpath,2020,0.0,0.0
+Zagreb,Panoramax,footpath,2021,5.819327,0.0
+Zagreb,Panoramax,footpath,2022,5.819327,0.0
+Zagreb,Panoramax,footpath,2023,9.073591,0.0
+Zagreb,Panoramax,footpath,2024,10.365853,0.0
+Zagreb,Panoramax,footpath,2025,18.486208,0.0
+Zagreb,Panoramax,footpath,2026,36.617414,0.0
+Zagreb,Panoramax,all streets,2012,0.0,0.0
+Zagreb,Panoramax,all streets,2013,0.0,0.0
+Zagreb,Panoramax,all streets,2014,0.0,0.0
+Zagreb,Panoramax,all streets,2015,0.0,0.0
+Zagreb,Panoramax,all streets,2016,0.0,0.0
+Zagreb,Panoramax,all streets,2017,0.0,0.0
+Zagreb,Panoramax,all streets,2018,0.0,0.0
+Zagreb,Panoramax,all streets,2019,0.0,0.0
+Zagreb,Panoramax,all streets,2020,0.0,0.0
+Zagreb,Panoramax,all streets,2021,6.122954,0.0
+Zagreb,Panoramax,all streets,2022,6.122954,0.0
+Zagreb,Panoramax,all streets,2023,9.624517,0.0
+Zagreb,Panoramax,all streets,2024,10.962691,0.0
+Zagreb,Panoramax,all streets,2025,18.2137,0.0
+Zagreb,Panoramax,all streets,2026,36.370682,0.0
+Barcelona,Mapillary,road,2012,3.535998,0.0
+Barcelona,Mapillary,road,2013,4.201691,0.0
+Barcelona,Mapillary,road,2014,8.63909,0.0
+Barcelona,Mapillary,road,2015,25.442486,0.0
+Barcelona,Mapillary,road,2016,28.255615,0.0
+Barcelona,Mapillary,road,2017,45.252151,0.0
+Barcelona,Mapillary,road,2018,45.60845,0.0
+Barcelona,Mapillary,road,2019,47.840648,0.0
+Barcelona,Mapillary,road,2020,57.9747,0.0
+Barcelona,Mapillary,road,2021,65.028727,0.0
+Barcelona,Mapillary,road,2022,66.185491,0.0
+Barcelona,Mapillary,road,2023,66.210874,0.0
+Barcelona,Mapillary,road,2024,70.146421,0.0
+Barcelona,Mapillary,road,2025,72.958932,0.0
+Barcelona,Mapillary,road,2026,73.227531,0.0
+Barcelona,Mapillary,footpath,2012,3.770129,0.0
+Barcelona,Mapillary,footpath,2013,4.461575,0.0
+Barcelona,Mapillary,footpath,2014,8.614,0.0
+Barcelona,Mapillary,footpath,2015,22.058785,0.0
+Barcelona,Mapillary,footpath,2016,26.662154,0.0
+Barcelona,Mapillary,footpath,2017,43.104978,0.0
+Barcelona,Mapillary,footpath,2018,43.751174,0.0
+Barcelona,Mapillary,footpath,2019,46.653309,0.0
+Barcelona,Mapillary,footpath,2020,56.392025,0.0
+Barcelona,Mapillary,footpath,2021,64.858127,0.0
+Barcelona,Mapillary,footpath,2022,65.96549,0.0
+Barcelona,Mapillary,footpath,2023,66.337651,0.0
+Barcelona,Mapillary,footpath,2024,70.331401,0.0
+Barcelona,Mapillary,footpath,2025,72.601258,0.0
+Barcelona,Mapillary,footpath,2026,72.945814,0.0
+Barcelona,Mapillary,all streets,2012,3.694252,0.0
+Barcelona,Mapillary,all streets,2013,4.377351,0.0
+Barcelona,Mapillary,all streets,2014,8.622131,0.0
+Barcelona,Mapillary,all streets,2015,23.15538,0.0
+Barcelona,Mapillary,all streets,2016,27.178565,0.0
+Barcelona,Mapillary,all streets,2017,43.800837,0.0
+Barcelona,Mapillary,all streets,2018,44.353083,0.0
+Barcelona,Mapillary,all streets,2019,47.038104,0.0
+Barcelona,Mapillary,all streets,2020,56.904941,0.0
+Barcelona,Mapillary,all streets,2021,64.913415,0.0
+Barcelona,Mapillary,all streets,2022,66.036788,0.0
+Barcelona,Mapillary,all streets,2023,66.296565,0.0
+Barcelona,Mapillary,all streets,2024,70.271453,0.0
+Barcelona,Mapillary,all streets,2025,72.717173,0.0
+Barcelona,Mapillary,all streets,2026,73.037114,0.0
+Barcelona,Panoramax,road,2012,0.0,0.0
+Barcelona,Panoramax,road,2013,0.0,0.0
+Barcelona,Panoramax,road,2014,0.0,0.0
+Barcelona,Panoramax,road,2015,0.0,0.0
+Barcelona,Panoramax,road,2016,0.0,0.0
+Barcelona,Panoramax,road,2017,0.0,0.0
+Barcelona,Panoramax,road,2018,0.0,0.0
+Barcelona,Panoramax,road,2019,0.0,0.0
+Barcelona,Panoramax,road,2020,2.34724,0.0
+Barcelona,Panoramax,road,2021,2.34724,0.0
+Barcelona,Panoramax,road,2022,3.748335,0.0
+Barcelona,Panoramax,road,2023,5.718135,0.0
+Barcelona,Panoramax,road,2024,5.766292,0.0
+Barcelona,Panoramax,road,2025,6.181494,0.0
+Barcelona,Panoramax,road,2026,7.485398,0.0
+Barcelona,Panoramax,footpath,2012,0.0,0.0
+Barcelona,Panoramax,footpath,2013,0.0,0.0
+Barcelona,Panoramax,footpath,2014,0.0,0.0
+Barcelona,Panoramax,footpath,2015,0.0,0.0
+Barcelona,Panoramax,footpath,2016,0.0,0.0
+Barcelona,Panoramax,footpath,2017,0.0,0.0
+Barcelona,Panoramax,footpath,2018,0.0,0.0
+Barcelona,Panoramax,footpath,2019,0.0,0.0
+Barcelona,Panoramax,footpath,2020,1.268634,0.0
+Barcelona,Panoramax,footpath,2021,1.268634,0.0
+Barcelona,Panoramax,footpath,2022,4.254887,0.0
+Barcelona,Panoramax,footpath,2023,7.110355,0.0
+Barcelona,Panoramax,footpath,2024,7.146002,0.0
+Barcelona,Panoramax,footpath,2025,7.528825,0.0
+Barcelona,Panoramax,footpath,2026,8.533679,0.0
+Barcelona,Panoramax,all streets,2012,0.0,0.0
+Barcelona,Panoramax,all streets,2013,0.0,0.0
+Barcelona,Panoramax,all streets,2014,0.0,0.0
+Barcelona,Panoramax,all streets,2015,0.0,0.0
+Barcelona,Panoramax,all streets,2016,0.0,0.0
+Barcelona,Panoramax,all streets,2017,0.0,0.0
+Barcelona,Panoramax,all streets,2018,0.0,0.0
+Barcelona,Panoramax,all streets,2019,0.0,0.0
+Barcelona,Panoramax,all streets,2020,1.61819,0.0
+Barcelona,Panoramax,all streets,2021,1.61819,0.0
+Barcelona,Panoramax,all streets,2022,4.090723,0.0
+Barcelona,Panoramax,all streets,2023,6.659162,0.0
+Barcelona,Panoramax,all streets,2024,6.698864,0.0
+Barcelona,Panoramax,all streets,2025,7.09218,0.0
+Barcelona,Panoramax,all streets,2026,8.193951,0.0

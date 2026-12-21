@@ -1,0 +1,15 @@
+{
+  "pairs": [
+    "Paris_09_pnx",
+    "Paris_04_mly",
+    "Paris_04_pnx",
+    "Paris_06_mly",
+    "Paris_06_pnx",
+    "Paris_09_mly",
+    "Amsterdam_08_mly",
+    "Amsterdam_08_pnx"
+  ],
+  "water": [
+    "canal_01"
+  ]
+}

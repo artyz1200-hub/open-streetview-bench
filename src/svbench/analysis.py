@@ -62,6 +62,29 @@ def coverage_tables():
             "licenses": pd.DataFrame(lic), "city_selection": sel}
 
 
+def coverage_by_year(first=2012):
+    """Share of the street length that had a photo within 15 m by the end of each year. Older photos are in the first year.
+
+    A few photos have a broken date and fit no year. The streets that only they cover are in only_broken_date_pct,
+    so the last year plus this column is exactly the value in coverage.csv.
+    """
+    last, rows = pd.Timestamp(CFG["dates"]["reference"]).year, []
+    for city in CFG["cities"]:
+        pts = geo.sample_points(geo.streets(city), CFG["coverage"]["step_m"])
+        for s in SOURCES:
+            if not geo.available(city, s):
+                continue
+            imgs, r = geo.images(city, s), CFG["coverage"]["radius_m"]
+            year = pd.DatetimeIndex(geo.first_seen(pts, imgs, r)).year.to_numpy()
+            broken = geo.covered(pts, imgs, r) & np.isnan(year)
+            for kind in ["road", "footpath", "all streets"]:
+                m = np.ones(len(pts), bool) if kind == "all streets" else (pts.kind == kind).to_numpy()
+                rows += [{"city": city, "source": s, "kind": kind, "year": y,
+                          "covered_pct": 100 * pts.len_m[m & (year <= y)].sum() / pts.len_m[m].sum(),
+                          "only_broken_date_pct": 100 * pts.len_m[m & broken].sum() / pts.len_m[m].sum()} for y in range(first, last + 1)]
+    return pd.DataFrame(rows)
+
+
 def selected_cities():
     s = pd.read_csv(RESULTS / "city_selection.csv")
     s = s[s.selected]
@@ -191,23 +214,42 @@ def city_ranking(pr, sh):
     return t
 
 
-def source_vs_model(pr, sh):
-    """Typical change of the greenery share at one place when only the source, or only the model, is swapped."""
-    ids = pr[pr.same_season].pair_id
+def swap_changes(sh, ids):
+    """Absolute change of the greenery share at each place for every swap, and the average over the source and the model swaps."""
     w = sh[sh.pair_id.isin(ids)].pivot(index="pair_id", columns=["source", "model"], values="greenery")
     changes = {("source", LABEL[k]): (w["Panoramax", k] - w["Mapillary", k]).abs() for k in MODELS}
     for i, a in enumerate(MODELS):
         for b in MODELS[i + 1:]:
             changes["model", f"{LABEL[a]} vs {LABEL[b]}"] = sum((w[s, a] - w[s, b]).abs() for s in SOURCES) / 2
+    src, mod = (pd.concat([changes[c] for c in changes if c[0] == what], axis=1).mean(axis=1) for what in ["source", "model"])
+    return changes, src, mod
+
+
+def source_vs_model(pr, sh):
+    """Typical change of the greenery share at one place when only the source, or only the model, is swapped."""
+    changes, src, mod = swap_changes(sh, pr[pr.same_season].pair_id)
     rows = []
     for (what, name), d in changes.items():
         m, lo, hi = bootstrap_ci(d, np.mean, CFG["bootstrap_samples"], CFG["seed"])
         rows.append({"swap": what, "detail": name, "n_places": len(d), "mean_abs_change": m, "ci_low": lo, "ci_high": hi,
                      "median_abs_change": d.median()})
-    src = pd.concat([changes[c] for c in changes if c[0] == "source"], axis=1).mean(axis=1)
-    mod = pd.concat([changes[c] for c in changes if c[0] == "model"], axis=1).mean(axis=1)
     for name, d in [("source", src), ("model", mod), ("source minus model", src - mod)]:
         m, lo, hi = bootstrap_ci(d, np.mean, CFG["bootstrap_samples"], CFG["seed"])
         rows.append({"swap": name, "detail": "average of all swaps", "n_places": len(d), "mean_abs_change": m, "ci_low": lo,
                      "ci_high": hi, "median_abs_change": d.median()})
+    return pd.DataFrame(rows)
+
+def source_vs_model_checks(pr, sh, outlier="Amsterdam_08"):
+    """Does "source minus model" survive without one extreme pair, without wrong views and without same-day pairs?"""
+    p = pr.set_index("pair_id")
+    same_view = pd.read_csv(RESULTS / "pair_view_check.csv").set_index("pair_id").same_view.reindex(p.index).eq(True)
+    subsets = {"same season": p.same_season, f"same season, without {outlier}": p.same_season & (p.index != outlier),
+               "same season, same view confirmed": p.same_season & same_view,
+               "same season, same view confirmed, different day": p.same_season & same_view & (p.date_gap_days >= 1)}
+    rows = []
+    for name, keep in subsets.items():
+        _, src, mod = swap_changes(sh, p.index[keep])
+        m, lo, hi = bootstrap_ci(src - mod, np.mean, CFG["bootstrap_samples"], CFG["seed"])
+        rows.append({"subset": name, "n_places": len(src), "source_change": src.mean(), "model_change": mod.mean(),
+                     "source_minus_model": m, "ci_low": lo, "ci_high": hi})
     return pd.DataFrame(rows)
